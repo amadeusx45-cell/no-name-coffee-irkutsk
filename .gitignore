@@ -15,3 +15,4 @@
 *.cer
 *.pfx
 .env*
+!/mobile-layout-v2.css
