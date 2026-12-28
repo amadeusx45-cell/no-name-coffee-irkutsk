@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/style.css
+!/editorial.css
+!/bootstrap.js
+!/menu.js
+!/intro.js
+!/gallery.js
+!/assets/
+!/assets/**
+*.pem
+*.key
+*.cer
+*.pfx
+.env*
